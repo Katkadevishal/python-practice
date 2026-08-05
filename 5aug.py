@@ -12,9 +12,9 @@ college = "TKA"
 Blood_group = "A+"
 
 print("---------MY ID CARD---------")
-print("Name: " + name)
-print("Age: " + str(age))
-print("City: " + city)
-print("Date of Birth: " + DOB)
-print("College: " + college)
-print("Blood group: " + Blood_group)
+print("Name: " , name)
+print("Age: " , age)
+print("City: " , city)
+print("Date of Birth: " , DOB)
+print("College: " , college)
+print("Blood group: " , Blood_group)
