@@ -1,0 +1,16 @@
+passenger_name = input("Enter passenger name: ")
+source_city = input("Enter source city: ")
+destination_city = input("Enter destination city: ")
+flight_number = input("Enter flight number: ")
+seat_no = input("Enter seat number: ")
+travel_date = input("Enter travel date: ")
+
+
+print("---------BOARDING PASS---------")
+print("Passenger Name: ", passenger_name)
+print("Source City: ", source_city)
+print("Destination City: ", destination_city)   
+print("Flight Number: ", flight_number)
+print("Seat Number: ", seat_no)
+print("Travel Date: ", travel_date)
+print("-------HAPPY JOURNEY-------")
