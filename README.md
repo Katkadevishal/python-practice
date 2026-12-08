@@ -2,11 +2,34 @@
 
 My Python fundamentals exercises and mock interview preparation. The notebooks show the examples I worked through, with code cells and saved outputs.
 
-| Notebook | Topics |
-| --- | --- |
-| [Integer and string practice](datatypes/integer.ipynb) | Digit extraction, string indexing and slicing, searching, and common string methods |
-| [List practice](datatypes/list.ipynb) | Indexing and slicing, mutability, adding items, sorting, and reversing |
+## Jupyter notebooks
 
-Open either notebook in GitHub’s **Preview** tab to see its cells and outputs, or open it in VS Code or Jupyter to run the exercises.
+| File | Topics |
+| --- | --- |
+| [10aug.ipynb](10aug.ipynb) | Comparison operators, user input, conditional statements, and logical operators |
+| [12aug.ipynb](12aug.ipynb) | Arithmetic exercises, even-or-odd checks, and FizzBuzz |
+| [13aug.ipynb](13aug.ipynb) | Conditional statements through login and employee bonus eligibility exercises |
+| [13aug_task1.ipynb](13aug_task1.ipynb) | String basics, indexing, and slicing |
+| [13aug_task2.ipynb](13aug_task2.ipynb) | String concatenation, length, indexing, slicing, and reconstruction |
+| [Aug17.ipynb](Aug17.ipynb) | String slicing exercises, masking digits, and parsing error codes |
+| [integer.ipynb](datatypes/integer.ipynb) | Digit extraction, string indexing and slicing, searching, and common string methods |
+| [list.ipynb](datatypes/list.ipynb) | Indexing and slicing, mutability, adding items, sorting, and reversing |
+
+See the [Data Types README](datatypes/README.md) for the notebooks in that folder.
+
+## Python scripts
+
+| File | Topics |
+| --- | --- |
+| [4aug.py](4aug.py) | Variables, printing values, and using `type()` and `id()` |
+| [5aug.py](5aug.py) | Storing values in variables and printing a sample ID card |
+| [5aug_task2.py](5aug_task2.py) | Built-in data types and inspecting them with `type()` |
+| [5aug_task3.py](5aug_task3.py) | Inspecting object identity with `id()` |
+| [6aug_task1.py](6aug_task1.py) | Collecting input and printing an ID card |
+| [6aug_task2.py](6aug_task2.py) | Collecting passenger and trip details and printing a boarding pass |
+
+## View and run the exercises
+
+Open a notebook in GitHub’s **Preview** tab to see its cells and saved outputs, or open it in VS Code or Jupyter to run the exercises. Run scripts from the repository folder with Python, for example `python 4aug.py`.
 
 Practicing Python fundamentals in the AI era helps me choose the right approach, understand AI-generated code, and verify that it works.
