@@ -13,7 +13,7 @@ My Python fundamentals exercises and mock interview preparation. The notebooks s
 | [13aug_task2.ipynb](13aug_task2.ipynb) | String concatenation, length, indexing, slicing, and reconstruction |
 | [Aug17.ipynb](Aug17.ipynb) | String slicing exercises, masking digits, and parsing error codes |
 | [integer.ipynb](datatypes/integer.ipynb) | Digit extraction, string indexing and slicing, searching, and common string methods |
-| [list.ipynb](datatypes/list.ipynb) | Indexing and slicing, mutability, adding items, sorting, and reversing |
+| [List practice walkthrough](datatypes/list-practice.md) · [Notebook](datatypes/list.ipynb) | Indexing and slicing, mutability, adding items, sorting, and reversing |
 
 See the [Data Types README](datatypes/README.md) for the notebooks in that folder.
 
