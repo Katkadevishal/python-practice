@@ -7,13 +7,15 @@ My Python fundamentals exercises and mock interview preparation. The notebooks s
 | File | Topics |
 | --- | --- |
 | [10aug.ipynb](10aug.ipynb) | Comparison operators, user input, conditional statements, and logical operators |
-| [12aug.ipynb](12aug.ipynb) | Arithmetic exercises, even-or-odd checks, and FizzBuzz |
+| [12aug.ipynb](12aug.ipynb) | Number sign, even-or-odd checks, and FizzBuzz |
 | [13aug.ipynb](13aug.ipynb) | Conditional statements through login and employee bonus eligibility exercises |
 | [13aug_task1.ipynb](13aug_task1.ipynb) | String basics, indexing, and slicing |
 | [13aug_task2.ipynb](13aug_task2.ipynb) | String concatenation, length, indexing, slicing, and reconstruction |
 | [Aug17.ipynb](Aug17.ipynb) | String slicing exercises, masking digits, and parsing error codes |
 | [integer.ipynb](datatypes/integer.ipynb) | Digit extraction, string indexing and slicing, searching, and common string methods |
 | [List practice walkthrough](datatypes/list-practice.md) · [Notebook](datatypes/list.ipynb) | Indexing and slicing, mutability, adding items, sorting, and reversing |
+
+In `12aug.ipynb`, the number-sign exercise classifies integers as negative, zero, or positive, with saved examples for `-4`, `0`, and `4`. FizzBuzz checks divisibility by both 3 and 5 first (`15 → fizzbuzz`), then by 3 only (`9 → fizz`) or 5 only (`10 → buzz`). It prints the input number if neither divisor applies (`56 → 56`). Zero is divisible by both and prints `fizzbuzz`.
 
 See the [Data Types README](datatypes/README.md) for the notebooks in that folder.
 
