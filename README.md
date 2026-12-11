@@ -17,6 +17,8 @@ My Python fundamentals exercises and mock interview preparation. The notebooks s
 
 In `12aug.ipynb`, the number-sign exercise classifies integers as negative, zero, or positive, with saved examples for `-4`, `0`, and `4`. FizzBuzz checks divisibility by both 3 and 5 first (`15 → fizzbuzz`), then by 3 only (`9 → fizz`) or 5 only (`10 → buzz`). It prints the input number if neither divisor applies (`56 → 56`). Zero is divisible by both and prints `fizzbuzz`.
 
+In `datatypes/integer.ipynb`, the phone cleanup example uses `strip()`, `removeprefix("+91")`, and `replace("-", "")` to turn `"  +91-00000-00000  "` into `"0000000000"`, preserving leading zeros. The name example uses `split()`, `join()`, and `title()` to collapse uneven whitespace and produce `Vishal Kumar Katkade`.
+
 See the [Data Types README](datatypes/README.md) for the notebooks in that folder.
 
 ## Python scripts
