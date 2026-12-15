@@ -31,9 +31,9 @@ See the [Data Types README](datatypes/README.md) for the notebooks in that folde
 | [5aug_task3.py](5aug_task3.py) | Inspecting object identity with `id()` |
 | [6aug_task1.py](6aug_task1.py) | Collecting input and printing an ID card |
 | [6aug_task2.py](6aug_task2.py) | Collecting passenger and trip details and printing a boarding pass |
-| [inventory_practice.py](inventory_practice.py) | Stock checks, dictionary loops, Boolean returns, `*args`, keyword-only arguments, and `**kwargs` |
+| [inventory_practice.py](inventory_practice.py) | Stock checks, dictionary loops, running totals, Boolean returns, `*args`, keyword-only arguments, and `**kwargs` |
 
-Run `python inventory_practice.py` from the repository folder. With five pens in stock, orders of 3 and 5 can ship and an order of 7 cannot. The restock list includes items below the threshold, so an item with exactly three units is excluded at a threshold of three.
+Run `python inventory_practice.py` from the repository folder. With five pens in stock, orders of 3 and 5 can ship and an order of 7 cannot. The restock list includes items below the threshold, so an item with exactly three units is excluded at a threshold of three. `low_stock_total(5, 20, 8, 50, 3, 10)` adds the quantities strictly below 10 and returns `16`. With no arguments it returns `0`.
 
 ## View and run the exercises
 

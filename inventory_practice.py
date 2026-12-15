@@ -13,6 +13,14 @@ def restock_items(stock, minimum_quantity):
     return items
 
 
+def low_stock_total(*quantities) -> int:
+    total = 0
+    for quantity in quantities:
+        if quantity < 10:
+            total += quantity
+    return total
+
+
 def print_order_summary(*products, order_id, **details):
     print(f"Order {order_id}: {', '.join(products)}")
     for label, value in details.items():
@@ -31,4 +39,5 @@ if __name__ == "__main__":
     stock = {"pens": 5, "notebooks": 2, "erasers": 0, "markers": 3}
     print("Restock:", ", ".join(restock_items(stock, minimum_quantity=3)))
 
+    print("Low stock total:", low_stock_total(5, 20, 8, 50, 3, 10))
     print_order_summary("pens", "notebooks", order_id=101, priority="standard")
