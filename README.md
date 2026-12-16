@@ -14,11 +14,13 @@ My Python fundamentals exercises and mock interview preparation. The notebooks s
 | [Aug17.ipynb](Aug17.ipynb) | String slicing exercises, masking digits, and parsing error codes |
 | [integer.ipynb](datatypes/integer.ipynb) | Digit extraction, string indexing and slicing, searching, and common string methods |
 | [List practice walkthrough](datatypes/list-practice.md) · [Notebook](datatypes/list.ipynb) | Indexing and slicing, mutability, adding items, sorting, and reversing |
-| [functions.ipynb](functions.ipynb) | Function calls and return values, arguments, scope, lambdas, recursion, higher-order functions, nested functions, and closures |
+| [functions.ipynb](functions.ipynb) | Function calls and return values, arguments, scope, lambdas, recursion, function composition, higher-order functions, nested functions, and closures |
 
 In `12aug.ipynb`, the number-sign exercise classifies integers as negative, zero, or positive, with saved examples for `-4`, `0`, and `4`. FizzBuzz checks divisibility by both 3 and 5 first (`15 → fizzbuzz`), then by 3 only (`9 → fizz`) or 5 only (`10 → buzz`). It prints the input number if neither divisor applies (`56 → 56`). Zero is divisible by both and prints `fizzbuzz`.
 
 In `datatypes/integer.ipynb`, the phone cleanup example uses `strip()`, `removeprefix("+91")`, and `replace("-", "")` to turn `"  +91-00000-00000  "` into `"0000000000"`, preserving leading zeros. The name example uses `split()`, `join()`, and `title()` to collapse uneven whitespace and produce `Vishal Kumar Katkade`.
+
+In `functions.ipynb`, the composition example shows how call order changes the result. Adding one to `5` and then doubling gives `12`. Doubling first and then adding one gives `11`.
 
 See the [Data Types README](datatypes/README.md) for the notebooks in that folder.
 
