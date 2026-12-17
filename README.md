@@ -36,7 +36,7 @@ See the [Data Types README](datatypes/README.md) for the notebooks in that folde
 | [6aug_task2.py](6aug_task2.py) | Collecting passenger and trip details and printing a boarding pass |
 | [inventory_practice.py](inventory_practice.py) | Stock checks, dictionary loops, running totals, Boolean returns, `*args`, keyword-only arguments, and `**kwargs` |
 
-Run `python inventory_practice.py` from the repository folder. With five pens in stock, orders of 3 and 5 can ship and an order of 7 cannot. The restock list includes items below the threshold, so an item with exactly three units is excluded at a threshold of three. `low_stock_total(5, 20, 8, 50, 3, 10)` adds the quantities strictly below 10 and returns `16`. With no arguments it returns `0`.
+Run `python inventory_practice.py` from the repository folder. With five pens in stock, orders of 3 and 5 can ship and an order of 7 cannot. The restock list includes items below the threshold, so an item with exactly three units is excluded at a threshold of three. `low_stock_total(5, 20, 8, 50, 3, 10)` adds the quantities strictly below 10 and returns `16`. With no arguments it returns `0`. Pass a keyword-only `limit` to change the cutoff. For example, `low_stock_total(5, 20, 8, 50, 3, 10, limit=5)` returns `3` because the quantity of exactly `5` is excluded.
 
 ## View and run the exercises
 

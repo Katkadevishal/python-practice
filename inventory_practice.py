@@ -13,10 +13,11 @@ def restock_items(stock, minimum_quantity):
     return items
 
 
-def low_stock_total(*quantities) -> int:
+def low_stock_total(*quantities, limit=10) -> int:
+    """Return the sum of quantities strictly below the threshold."""
     total = 0
     for quantity in quantities:
-        if quantity < 10:
+        if quantity < limit:
             total += quantity
     return total
 
@@ -40,4 +41,5 @@ if __name__ == "__main__":
     print("Restock:", ", ".join(restock_items(stock, minimum_quantity=3)))
 
     print("Low stock total:", low_stock_total(5, 20, 8, 50, 3, 10))
+    print("Low stock total below 5:", low_stock_total(5, 20, 8, 50, 3, 10, limit=5))
     print_order_summary("pens", "notebooks", order_id=101, priority="standard")
