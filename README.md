@@ -22,6 +22,8 @@ In `datatypes/integer.ipynb`, the phone cleanup example uses `strip()`, `removep
 
 In `functions.ipynb`, the composition example shows how call order changes the result. Adding one to `5` and then doubling gives `12`. Doubling first and then adding one gives `11`.
 
+The fixed-width error ID example at the end of `Aug17.ipynb` slices `ERR20260817DB0456` into `ERR`, `20260817`, `DB`, and `0456`. The final field stays a string so its leading zero is preserved.
+
 See the [Data Types README](datatypes/README.md) for the notebooks in that folder.
 
 ## Python scripts
